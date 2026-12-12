@@ -11,6 +11,7 @@
     "bukhari-00236",
     "bukhari-00252",
     "bukhari-00253",
+    "bukhari-00269",
     "bukhari-00279",
     "bukhari-00286",
     "bukhari-00349",
@@ -28,6 +29,7 @@
     "bukhari-00723",
     "bukhari-00742",
     "bukhari-00803",
+    "bukhari-00804",
     "bukhari-00837",
     "bukhari-00854",
     "bukhari-00882",
@@ -238,6 +240,7 @@
     "bukhari-06130",
     "bukhari-06146",
     "bukhari-06168",
+    "bukhari-06179",
     "bukhari-06217",
     "bukhari-06221",
     "bukhari-06223",
@@ -253,6 +256,7 @@
     "bukhari-06351",
     "bukhari-06399",
     "bukhari-06544",
+    "bukhari-06563",
     "bukhari-06596",
     "bukhari-06608",
     "bukhari-06612",
@@ -420,6 +424,7 @@
     "muslim-04010",
     "muslim-04014",
     "muslim-04054",
+    "muslim-04066",
     "muslim-04092",
     "muslim-04143",
     "muslim-04148",
@@ -534,6 +539,7 @@
     "muslim-06745",
     "muslim-06754",
     "muslim-06770",
+    "muslim-06877",
     "muslim-06882",
     "muslim-06927",
     "muslim-06929",
@@ -3514,6 +3520,36 @@
       "id": "muslim-05870",
       "video_id": "ccXn2UOQXzY",
       "at": "2026-12-11T22:53:45.235960+00:00"
+    },
+    {
+      "id": "bukhari-06179",
+      "video_id": "GlTo24BhwJU",
+      "at": "2026-12-12T21:20:04.321710+00:00"
+    },
+    {
+      "id": "bukhari-06563",
+      "video_id": "4_QxXMTVjaQ",
+      "at": "2026-12-12T21:21:09.090609+00:00"
+    },
+    {
+      "id": "muslim-06877",
+      "video_id": "zi3YAvCiHCw",
+      "at": "2026-12-12T21:22:04.006115+00:00"
+    },
+    {
+      "id": "muslim-04066",
+      "video_id": "YHWrIgJbtFs",
+      "at": "2026-12-12T21:22:44.421539+00:00"
+    },
+    {
+      "id": "bukhari-00269",
+      "video_id": "bK9uEtDmKso",
+      "at": "2026-12-12T21:23:39.090810+00:00"
+    },
+    {
+      "id": "bukhari-00804",
+      "video_id": "mC3_moUhaPI",
+      "at": "2026-12-12T21:24:33.894428+00:00"
     }
   ]
 }
